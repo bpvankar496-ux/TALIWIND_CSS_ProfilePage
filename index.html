@@ -1,0 +1,102 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Profile Dashboard</title>
+
+  <!-- Tailwind CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+    }
+  </style>
+</head>
+<body class="min-h-screen bg-gradient-to-br from-indigo-500 via-purple-500 to-pink-500">
+
+  <!-- Navbar -->
+  <nav class="flex justify-between items-center px-8 py-5 text-white">
+    <h1 class="text-2xl font-bold tracking-wide">Software Engineering<span class="text-yellow-300">.</span></h1>
+    <div class="hidden md:flex gap-8 text-sm font-medium">
+      <a class="hover:text-yellow-300 cursor-pointer">Home</a>
+      <a class="hover:text-yellow-300 cursor-pointer">Skills</a>
+      <a class="hover:text-yellow-300 cursor-pointer">Contact</a>
+    </div>
+  </nav>
+
+  <!-- Main -->
+  <div class="flex flex-col items-center mt-10 px-4">
+
+    <!-- Profile Card -->
+    <div class="relative bg-white/20 backdrop-blur-xl border border-white/30
+                rounded-3xl shadow-2xl p-8 w-full max-w-sm text-center
+                hover:scale-105 transition duration-500">
+
+      <!-- Profile Image -->
+      <img
+        src="https://images.unsplash.com/photo-1544005313-94ddf0286df2"
+        class="w-32 h-32 rounded-full mx-auto border-4 border-white shadow-lg object-cover"
+        alt="profile"
+      />
+
+      <h2 class="mt-5 text-2xl font-bold text-white">Bhoomika Vankar</h2>
+      <p class="text-yellow-300 font-medium">Web Developer</p>
+
+      <p class="mt-4 text-sm text-white/80 leading-relaxed">
+        I design modern, responsive & clean UI using Tailwind CSS ,html,css,js & React.
+        Focused on aesthetics and performance.
+      </p>
+
+      <!-- Skills -->
+      <div class="mt-5 flex flex-wrap justify-center gap-2">
+        <span class="px-3 py-1 bg-white/20 text-white rounded-full text-xs">HTML</span>
+        <span class="px-3 py-1 bg-white/20 text-white rounded-full text-xs">CSS</span>
+        <span class="px-3 py-1 bg-white/20 text-white rounded-full text-xs">Tailwind</span>
+        <span class="px-3 py-1 bg-white/20 text-white rounded-full text-xs">React</span>
+        <span class="px-3 py-1 bg-white/20 text-white rounded-full text-xs">Js</span>
+      <span class="px-3 py-1 bg-white/20 text-white rounded-full text-xs">Mongoosh</span>
+      
+      </div>
+
+      <!-- Buttons -->
+      <div class="mt-7 flex gap-4 justify-center">
+        <button class="px-5 py-2 rounded-full bg-yellow-400 text-black font-semibold
+                       hover:bg-yellow-300 transition">
+          Follow
+        </button>
+        <button class="px-5 py-2 rounded-full border border-white text-white
+                       hover:bg-white hover:text-black transition">
+          Message
+        </button>
+      </div>
+    </div>
+
+    <!-- Stats -->
+    <div class="mt-12 grid grid-cols-1 md:grid-cols-3 gap-6 w-full max-w-4xl">
+
+      <div class="bg-white/20 backdrop-blur-xl rounded-2xl p-6 text-center text-white shadow-lg">
+        <h3 class="text-4xl font-bold text-yellow-300">30</h3>
+        <p class="mt-1 text-sm">Projects</p>
+      </div>
+
+      <div class="bg-white/20 backdrop-blur-xl rounded-2xl p-6 text-center text-white shadow-lg">
+        <h3 class="text-4xl font-bold text-green-300">2.4K</h3>
+        <p class="mt-1 text-sm">Followers</p>
+      </div>
+
+      <div class="bg-white/20 backdrop-blur-xl rounded-2xl p-6 text-center text-white shadow-lg">
+        <h3 class="text-4xl font-bold text-pink-300">1+</h3>
+        <p class="mt-1 text-sm">Years Experience</p>
+      </div>
+
+    </div>
+  </div>
+
+</body>
+</html>
